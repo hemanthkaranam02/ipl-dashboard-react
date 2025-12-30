@@ -1,0 +1,32 @@
+/* Write your CSS here */
+.latest-match-card {
+  background-color: #0f172a;
+  border-radius: 8px;
+  padding: 16px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.match-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.team-name {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.competing-team-logo {
+  width: 100px;
+}
+
+.separator {
+  border: 1px solid #475569;
+  margin: 12px 0;
+}
+
+.match-bottom p {
+  margin: 4px 0;
+}

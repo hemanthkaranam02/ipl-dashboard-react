@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.team-card {
+  background-color: #ffffff33;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  width: 45%;
+  max-width: 250px;
+  text-align: center;
+}
+
+.team-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  padding: 10px;
+  color: #ffffff;
+}
+
+.team-logo {
+  width: 80px;
+  height: 80px;
+}
+
+.team-name {
+  font-family: 'Bree Serif';
+  font-size: 16px;
+  margin-top: 10px;
+}

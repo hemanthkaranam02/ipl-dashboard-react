@@ -1,0 +1,65 @@
+/* Write your CSS here */
+.team-matches-bg {
+  min-height: 100vh;
+  padding: 20px;
+  color: #ffffff;
+  font-family: 'Bree Serif';
+}
+
+.team-banner {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.latest-matches-heading {
+  font-size: 22px;
+  margin: 16px 0;
+}
+
+.recent-matches-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  list-style-type: none;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+/* Team-specific gradient backgrounds */
+.KKR {
+  background-image: linear-gradient(to bottom, #5755a7, #d91c1f);
+}
+
+.RCB {
+  background-image: linear-gradient(to bottom, #a4261d, #1e293b);
+}
+
+.MI {
+  background-image: linear-gradient(to bottom, #13418b, #1e293b);
+}
+
+.CSK {
+  background-image: linear-gradient(to bottom, #f7db00, #1e293b);
+}
+
+.SRH {
+  background-image: linear-gradient(to bottom, #f26d22, #1e293b);
+}
+
+.DC {
+  background-image: linear-gradient(to bottom, #4f5db0, #1e293b);
+}
+
+.KXP {
+  background-image: linear-gradient(to bottom, #da237b, #1e293b);
+}
+
+.RR {
+  background-image: linear-gradient(to bottom, #5755a7, #da237b);
+}
